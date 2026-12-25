@@ -1,0 +1,16 @@
+[general]
+name=Spectral Pro Indices Calculator
+qgisMinimumVersion=3.28
+description=Modular remote sensing spectral indices calculator supporting multi-file and multiband rasters, auto-detection, independent band mapping, and batch processing.
+version=2.0.0
+author=Samir Rajan Bhandari
+email=support@example.org
+about=Redesigned Spectral Pro Indices Calculator with JSON-driven index catalog, safe AST expression engine, alignment checks, validation reports, and QGIS task batching.
+tracker=https://github.com/Samrbhandari/qgis_spectral-pro_indices_calculator/issues
+repository=https://github.com/Samrbhandari/qgis_spectral-pro_indices_calculator
+changelog=See CHANGELOG.md
+experimental=False
+deprecated=False
+category=Raster
+icon=icon.png
+hasProcessingProvider=no
