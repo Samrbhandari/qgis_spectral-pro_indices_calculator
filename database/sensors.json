@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "presets": {
+    "LANDSAT_8_OLI": {
+      "BLUE": 2,
+      "GREEN": 3,
+      "RED": 4,
+      "NIR": 5,
+      "SWIR1": 6,
+      "SWIR2": 7,
+      "PAN": 8,
+      "THERMAL": 10
+    },
+    "LANDSAT_9_OLI2": {
+      "BLUE": 2,
+      "GREEN": 3,
+      "RED": 4,
+      "NIR": 5,
+      "SWIR1": 6,
+      "SWIR2": 7,
+      "PAN": 8,
+      "THERMAL": 10
+    },
+    "LANDSAT_7_ETM": {
+      "BLUE": 1,
+      "GREEN": 2,
+      "RED": 3,
+      "NIR": 4,
+      "SWIR1": 5,
+      "SWIR2": 7,
+      "PAN": 8,
+      "THERMAL": 6
+    },
+    "LANDSAT_5_TM": {
+      "BLUE": 1,
+      "GREEN": 2,
+      "RED": 3,
+      "NIR": 4,
+      "SWIR1": 5,
+      "SWIR2": 7,
+      "THERMAL": 6
+    },
+    "SENTINEL_2_MSI": {
+      "BLUE": 2,
+      "GREEN": 3,
+      "RED": 4,
+      "RED_EDGE_1": 5,
+      "RED_EDGE_2": 6,
+      "RED_EDGE_3": 7,
+      "NIR": 8,
+      "NIR_NARROW": 9,
+      "SWIR1": 11,
+      "SWIR2": 12
+    },
+    "MODIS": {
+      "RED": 1,
+      "NIR": 2,
+      "BLUE": 3,
+      "GREEN": 4,
+      "SWIR2": 7,
+      "SWIR1": 6
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "band_tokens": {
+    "BLUE": [
+      "_B2",
+      "_B02",
+      "B02",
+      "SR_B2",
+      "BAND_2",
+      "BLUE"
+    ],
+    "GREEN": [
+      "_B3",
+      "_B03",
+      "B03",
+      "SR_B3",
+      "BAND_3",
+      "GREEN"
+    ],
+    "RED": [
+      "_B4",
+      "_B04",
+      "B04",
+      "SR_B4",
+      "BAND_4",
+      "RED"
+    ],
+    "RED_EDGE_1": [
+      "_B05",
+      "B05",
+      "RE1"
+    ],
+    "RED_EDGE_2": [
+      "_B06",
+      "B06",
+      "RE2"
+    ],
+    "RED_EDGE_3": [
+      "_B07",
+      "B07",
+      "RE3"
+    ],
+    "NIR": [
+      "_B5",
+      "_B08",
+      "B08",
+      "SR_B5",
+      "NIR"
+    ],
+    "NIR_NARROW": [
+      "_B8A",
+      "B8A",
+      "NIR_NARROW"
+    ],
+    "SWIR1": [
+      "_B6",
+      "_B11",
+      "B11",
+      "SR_B6",
+      "SWIR1"
+    ],
+    "SWIR2": [
+      "_B7",
+      "_B12",
+      "B12",
+      "SR_B7",
+      "SWIR2"
+    ],
+    "THERMAL": [
+      "_B10",
+      "_B6",
+      "ST_B10",
+      "TIR"
+    ]
+  }
+}

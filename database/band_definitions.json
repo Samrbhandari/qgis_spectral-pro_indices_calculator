@@ -1,0 +1,164 @@
+{
+  "version": "1.0.0",
+  "roles": {
+    "BLUE": {
+      "label": "Blue",
+      "wavelength_nm": [
+        450,
+        520
+      ],
+      "aliases": [
+        "blue",
+        "b_blue"
+      ]
+    },
+    "GREEN": {
+      "label": "Green",
+      "wavelength_nm": [
+        520,
+        600
+      ],
+      "aliases": [
+        "green",
+        "b_green"
+      ]
+    },
+    "RED": {
+      "label": "Red",
+      "wavelength_nm": [
+        620,
+        690
+      ],
+      "aliases": [
+        "red",
+        "b_red"
+      ]
+    },
+    "NIR": {
+      "label": "NIR",
+      "wavelength_nm": [
+        760,
+        900
+      ],
+      "aliases": [
+        "nir",
+        "nir_broad"
+      ]
+    },
+    "NIR_NARROW": {
+      "label": "NIR Narrow",
+      "wavelength_nm": [
+        855,
+        880
+      ],
+      "aliases": [
+        "nir_narrow",
+        "b8a"
+      ]
+    },
+    "SWIR1": {
+      "label": "SWIR1",
+      "wavelength_nm": [
+        1550,
+        1750
+      ],
+      "aliases": [
+        "swir1",
+        "swir_1",
+        "mir"
+      ]
+    },
+    "SWIR2": {
+      "label": "SWIR2",
+      "wavelength_nm": [
+        2080,
+        2350
+      ],
+      "aliases": [
+        "swir2",
+        "swir_2"
+      ]
+    },
+    "PAN": {
+      "label": "Panchromatic",
+      "wavelength_nm": [
+        500,
+        900
+      ],
+      "aliases": [
+        "pan",
+        "panchromatic"
+      ]
+    },
+    "THERMAL": {
+      "label": "Thermal",
+      "wavelength_nm": [
+        10400,
+        12500
+      ],
+      "aliases": [
+        "thermal",
+        "tir",
+        "lwir"
+      ]
+    },
+    "RED_EDGE_1": {
+      "label": "Red Edge 1",
+      "wavelength_nm": [
+        698,
+        713
+      ],
+      "aliases": [
+        "re1",
+        "red_edge_1"
+      ]
+    },
+    "RED_EDGE_2": {
+      "label": "Red Edge 2",
+      "wavelength_nm": [
+        733,
+        748
+      ],
+      "aliases": [
+        "re2",
+        "red_edge_2"
+      ]
+    },
+    "RED_EDGE_3": {
+      "label": "Red Edge 3",
+      "wavelength_nm": [
+        773,
+        793
+      ],
+      "aliases": [
+        "re3",
+        "red_edge_3"
+      ]
+    },
+    "RED_EDGE_4": {
+      "label": "Red Edge 4",
+      "wavelength_nm": [
+        850,
+        880
+      ],
+      "aliases": [
+        "re4",
+        "red_edge_4"
+      ]
+    },
+    "CUSTOM_1": {
+      "label": "Custom Band 1",
+      "wavelength_nm": null,
+      "aliases": [
+        "custom_1"
+      ]
+    },
+    "CUSTOM_2": {
+      "label": "Custom Band 2",
+      "wavelength_nm": null,
+      "aliases": [
+        "custom_2"
+      ]
+    }
+  }
+}

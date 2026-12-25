@@ -1,0 +1,279 @@
+{
+  "version": "2.0.0",
+  "indices": [
+    {
+      "id": "NDVI",
+      "name": "Normalized Difference Vegetation Index",
+      "short_name": "NDVI",
+      "category": "Vegetation",
+      "formula_display": "(NIR - RED) / (NIR + RED)",
+      "expression": "(NIR - RED) / (NIR + RED)",
+      "required_roles": [
+        "NIR",
+        "RED"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI",
+        "MODIS",
+        "DRONE_MULTISPECTRAL"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Surface reflectance (0-1 or scaled float)",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Measures live green vegetation vigor.",
+      "reference": "Rouse et al. (1974), NASA ERTS-1 Symposium",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "EVI",
+      "name": "Enhanced Vegetation Index",
+      "short_name": "EVI",
+      "category": "Vegetation",
+      "formula_display": "G * ((NIR - RED) / (NIR + C1 * RED - C2 * BLUE + L))",
+      "expression": "G * ((NIR - RED) / (NIR + C1 * RED - C2 * BLUE + L))",
+      "required_roles": [
+        "NIR",
+        "RED",
+        "BLUE"
+      ],
+      "sensors": [
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI",
+        "MODIS"
+      ],
+      "constants": {
+        "G": 2.5,
+        "C1": 6.0,
+        "C2": 7.5,
+        "L": 1.0
+      },
+      "constant_references": {
+        "G,C1,C2,L": "Huete et al. (2002)"
+      },
+      "scaling": "Reflectance [0.0, 1.0]",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Reduces canopy background and aerosol effects.",
+      "reference": "Huete et al. (2002), Remote Sensing of Environment",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "SAVI",
+      "name": "Soil-Adjusted Vegetation Index",
+      "short_name": "SAVI",
+      "category": "Vegetation",
+      "formula_display": "((NIR - RED) / (NIR + RED + L)) * (1 + L)",
+      "expression": "((NIR - RED) / (NIR + RED + L)) * (1 + L)",
+      "required_roles": [
+        "NIR",
+        "RED"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI",
+        "DRONE_MULTISPECTRAL"
+      ],
+      "constants": {
+        "L": 0.5
+      },
+      "constant_references": {
+        "L": "Huete (1988)"
+      },
+      "scaling": "Reflectance [0.0, 1.0]",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.5,
+        1.5
+      ],
+      "description": "Minimizes soil brightness in sparse canopies.",
+      "reference": "Huete (1988), Remote Sensing of Environment",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "NDWI",
+      "name": "Normalized Difference Water Index",
+      "short_name": "NDWI",
+      "category": "Water",
+      "formula_display": "(GREEN - NIR) / (GREEN + NIR)",
+      "expression": "(GREEN - NIR) / (GREEN + NIR)",
+      "required_roles": [
+        "GREEN",
+        "NIR"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI",
+        "MODIS"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Reflectance",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Enhances open water features.",
+      "reference": "McFeeters (1996), Int. J. Remote Sensing",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "MNDWI",
+      "name": "Modified NDWI",
+      "short_name": "MNDWI",
+      "category": "Water",
+      "formula_display": "(GREEN - SWIR1) / (GREEN + SWIR1)",
+      "expression": "(GREEN - SWIR1) / (GREEN + SWIR1)",
+      "required_roles": [
+        "GREEN",
+        "SWIR1"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Reflectance",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Suppresses built-up noise in water extraction.",
+      "reference": "Xu (2006), Int. J. Remote Sensing",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "NDBI",
+      "name": "Normalized Difference Built-up Index",
+      "short_name": "NDBI",
+      "category": "Urban and built-up",
+      "formula_display": "(SWIR1 - NIR) / (SWIR1 + NIR)",
+      "expression": "(SWIR1 - NIR) / (SWIR1 + NIR)",
+      "required_roles": [
+        "SWIR1",
+        "NIR"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Reflectance",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Highlights urban and impervious surfaces.",
+      "reference": "Zha et al. (2003), Int. J. Remote Sensing",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "BSI",
+      "name": "Bare Soil Index",
+      "short_name": "BSI",
+      "category": "Soil and bare land",
+      "formula_display": "((SWIR1 + RED) - (NIR + BLUE)) / ((SWIR1 + RED) + (NIR + BLUE))",
+      "expression": "((SWIR1 + RED) - (NIR + BLUE)) / ((SWIR1 + RED) + (NIR + BLUE))",
+      "required_roles": [
+        "SWIR1",
+        "RED",
+        "NIR",
+        "BLUE"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Reflectance",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Enhances bare soil detection.",
+      "reference": "Rikimaru et al. (2002), ACRS",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    },
+    {
+      "id": "NDMI",
+      "name": "Normalized Difference Moisture Index",
+      "short_name": "NDMI",
+      "category": "Moisture",
+      "formula_display": "(NIR - SWIR1) / (NIR + SWIR1)",
+      "expression": "(NIR - SWIR1) / (NIR + SWIR1)",
+      "required_roles": [
+        "NIR",
+        "SWIR1"
+      ],
+      "sensors": [
+        "LANDSAT_5_TM",
+        "LANDSAT_7_ETM",
+        "LANDSAT_8_OLI",
+        "LANDSAT_9_OLI2",
+        "SENTINEL_2_MSI",
+        "MODIS"
+      ],
+      "constants": {},
+      "constant_references": {},
+      "scaling": "Reflectance",
+      "output_dtype": "Float32",
+      "expected_range": [
+        -1.0,
+        1.0
+      ],
+      "description": "Estimates canopy water content.",
+      "reference": "Gao (1996), Remote Sensing of Environment",
+      "validation_status": "validated",
+      "implementation_status": "implemented",
+      "formula_version": "1.0.0"
+    }
+  ]
+}
